@@ -59,14 +59,6 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center pt-24 pb-20">
-        {/* Badge */}
-        <div className="animate-fade-in-up inline-flex items-center gap-2 px-4 py-2 rounded-full border border-eu-gold/30 bg-eu-gold/5 mb-8">
-          <span className="w-2 h-2 rounded-full bg-eu-gold animate-star-pulse" />
-          <span className="text-sm text-eu-gold/90 font-medium tracking-wide">
-            Launching Q1 2027 — The 28th Regime
-          </span>
-        </div>
-
         {/* Headline */}
         <h1 className="animate-fade-in-up delay-200 font-heading font-semibold text-5xl sm:text-6xl md:text-7xl lg:text-[5.2rem] text-white leading-[1.08] mb-6 tracking-tight">
           One Registration.
